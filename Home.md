@@ -7,15 +7,27 @@ Look and feel of UI components depends on class on body tag. Supported responsiv
 - .as-device-wide-desktop
 - .as-device-desktop
 - .as-device-tablet
+- .as-device-phone - accompanied by .as-device-phone-portrait or .as-device-phone-landscape
 - .as-device-phone-portrait
 - .as-device-phone-landscape
 
-# Structure
+# File structure
 Framework layout is based on modules and top level collector. Root SCSS directory is /src/main/scss
 - modules
 - _init.scss
 - _style.scss
 
+# Module structure
+Typical module consist of few files.
+
+- all.scss - default style
+- all-wide-desktop - desktop specific styles
+- all-tablet - desktop specific styles
+- all-phone - phone specific styles
+- all-phone-portrait - portrait mode specific styles
+- all-phone-landscape - landscape mode specific styles
+
+# Usage
 Typical usage is:
 
 ```scss
