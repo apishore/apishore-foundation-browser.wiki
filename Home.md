@@ -1,7 +1,7 @@
 # Modularity
 Framework consists of big number of small SCSS modules collected into one CSS.
 
-# Responsive
+# Responsiveness
 Look and feel of UI components depends on class on body tag. Supported responsive modes are:
 
 - .as-device-wide-desktop
@@ -9,3 +9,4 @@ Look and feel of UI components depends on class on body tag. Supported responsiv
 - .as-device-tablet
 - .as-device-phone-portrait
 - .as-device-phone-landscape
+
