@@ -1,6 +1,6 @@
 # Standalone classes
 
-Classes prefixes by ``-as`` (**a**pi**a**hore) are standalone classes.
+Classes prefixes by ``-as`` (**a**pi**s**hore) are standalone classes.
 
 ```html
 <div class="as-panel">
@@ -9,7 +9,7 @@ Classes prefixes by ``-as`` (**a**pi**a**hore) are standalone classes.
 
 # Modifiers
 
-Most of standalone classes have modifiers prefixed by ``-asa``` (**a**pi**a**hore **a**ddon).
+Most of standalone classes have modifiers prefixed by ``-asa``` (**a**pi**s**hore **a**ddon).
 
 ```html
 <div class="as-panel asa-text">
@@ -18,7 +18,7 @@ Most of standalone classes have modifiers prefixed by ``-asa``` (**a**pi**a**hor
 
 # Device specific modifiers
 
-Most of standalone classes have modifiers prefixed by ``-asd``` (**a**pi**a**hore **d**evice addon).
+Most of standalone classes have modifiers prefixed by ``-asd``` (**a**pi**s**hore **d**evice addon).
 
 This panel visible on phones only.
 ```html
