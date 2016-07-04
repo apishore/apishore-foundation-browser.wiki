@@ -2,8 +2,8 @@
 
 Gutters provide space between ui elements.
 
-|type | Description
--------------------
+| type | Description
+| --- | --- |
 | .as-gutter       | gutter at top, bottom, right and left
 | .as-left-gutter  | gutter at left
 | .as-right-gutter | gutter at right
