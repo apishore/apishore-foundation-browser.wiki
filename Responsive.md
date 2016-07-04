@@ -1,5 +1,5 @@
 # Use case
-Most of real life use cases of responsive design related to hide extra details on mobile device.
+Most of real life use cases of responsive design related to hide or show extra details on specific type of device.
 
 ```html
 <div class="asd-phone">Visible on phones only</div>
