@@ -18,7 +18,7 @@ Framework layout is based on modules and top level collector. Root SCSS director
 
 Typical usage is:
 
-'''
+```scss
 ///
 /// Initial import of variables and mixins
 ///
@@ -49,4 +49,4 @@ $as-appbar-bg-color: #fff;
 /// Import all modules by default
 ///
 @import "../../../../apishore-foundation-browser/src/main/scss/style";
-'''
+```
