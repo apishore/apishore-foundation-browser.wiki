@@ -20,4 +20,4 @@ Simple flex based layout system allows to easily create different layouts. Prima
 | .as-cell-fixed | Cell takes the rest of container width or height |
 
 # Path
-modules/scrollable
+modules/box
