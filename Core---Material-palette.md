@@ -1,6 +1,8 @@
 # Material palettes code module
 
-This core module defines set of SCSS variables designed to 
+This core module defines set of SCSS variables designed to handle material palettes.
+
+https://material.google.com/style/color.html
 
 # Palettes
 
