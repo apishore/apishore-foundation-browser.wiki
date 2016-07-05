@@ -57,6 +57,27 @@ Most of framework classes do not use palettes directly. Instead of that use conf
 ```scss
 color: map-get($as-palette-grey, 500);
 ```
+# Named colors
+All material colors accompanied by handy classes
+* .as-color-{palette}-{variant}
+* .as-bg-color-{palette}-{variant}
+
+Also there are two generic colors for each palette
+* .as-color-{palette} - color: map-get($map, 500);
+* .as-bgcolor-{palette} - background-color: map-get($map, 500);
+
+Sample usage
+```html
+<div class="as-bg-color-red as-color-white">
+</div>
+<div class="as-bg-color-red-200 as-color-white-dark">
+</div>
+```
+
+Primary usage of these classes for angular directives like this
+```html
+<div class="as-color-red-{{level}}" ng-bind="percent"></div>
+```
 
 # Path
 core-modules/material-palette
