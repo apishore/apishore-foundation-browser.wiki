@@ -17,3 +17,5 @@
 * [[Responsive module]]
 * [[Scrollable module]]
 
+## Components
+* [[Buttons module]]
