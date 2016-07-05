@@ -5,7 +5,7 @@
 ## Core modules
 
 * [[Normalize module]]
-* [[Core Material palette]]
+* [[Material palette]]
 
 ## Layout modules
 
