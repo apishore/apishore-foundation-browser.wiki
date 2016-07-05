@@ -6,4 +6,4 @@ Also normalize module provides additional resets suitable for rich web applicati
 
 #Path
 
-modules/normalize
+core-modules/normalize
